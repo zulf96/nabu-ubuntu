@@ -3,6 +3,15 @@
 كل ما نُفِّذ على الجهاز الحقيقي، مرتباً زمنياً. التنسيق مبني على
 [Keep a Changelog](https://keepachangelog.com/ar/1.1.0/).
 
+## [Unreleased]
+
+### أُصلح
+- استعادة الإقلاع المزدوج بعد OTA إلى HyperOS 1.0.6.0: إعادة تطبيق
+  `installer_bootmanager_NOSB.zip` من TWRP أعادت قائمة rEFInd وأقلعت أوبونتو
+  (مُختبَر على جهاز حقيقي؛ الفتحة النشطة كانت `a`). التوثيق:
+  [docs/13-ota-recovery.md](docs/13-ota-recovery.md).
+- أدوات وسكربتات الاستعادة في `tools/ota-recovery/` مع بصمات ملفات موثّقة.
+
 ## [1.0.0] — 2026-11-24
 
 ### أُضيف

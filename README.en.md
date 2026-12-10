@@ -74,6 +74,9 @@ Installation itself starts at [docs/02-install.md](docs/02-install.md).
 - Kernel command lines are **embedded in the `.efi` stub** — edit them only with
   `scripts/boot/patch-kernel-cmdline.sh` (length-preserving, with backup).
 - Back up `boot_b` before touching Android.
+- An Android OTA overwrites the DBPK-patched boot image and makes rEFInd disappear;
+  re-sideload `installer_bootmanager_NOSB.zip` from TWRP (see
+  [docs/13-ota-recovery.md](docs/13-ota-recovery.md)).
 
 ## Credits
 

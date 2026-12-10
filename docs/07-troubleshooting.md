@@ -244,6 +244,9 @@ sudo systemctl restart snapd
 تحديث أندرويد (OTA) قد يُعيد كتابة `boot_b` ويزيل ترقيع DBPK. الحل: أعد
 `sideload installer_bootmanager_NOSB.zip` من TWRP.
 
+> حالة HyperOS 1.0.6.0 (قائمة rEFInd تختفي تماماً بعد التحديث) موثّقة خطوة بخطوة،
+> مع نسخة احتياطية إلزامية وتراجع آمن، في [13 — استعادة الإقلاع بعد OTA](13-ota-recovery.md).
+
 ---
 
 ## 10. عند الطلب للمساعدة
